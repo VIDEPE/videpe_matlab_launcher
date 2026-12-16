@@ -1,0 +1,12 @@
+# MATLAB generated files
+*.asv
+*.m~
+slprj/
+codegen/
+
+# Downloaded VIDEPE build
+videpe-dist/
+
+# Operating system and IDE files
+.DS_Store
+.idea/
